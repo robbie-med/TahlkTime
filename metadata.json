@@ -1,0 +1,6 @@
+{
+  "name": "TalkTime",
+  "description": "A real-time meeting participation tracker to monitor and visualize speaking proportions among group members.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
